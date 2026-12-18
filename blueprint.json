@@ -32,7 +32,7 @@
 			"path": "/wordpress/wp-content/mu-plugins/styler-demo.php",
 			"data": {
 				"resource": "url",
-				"url": "https://raw.githubusercontent.com/YOUR-NAME/YOUR-REPO/main/live-preview/styler-demo.php"
+				"url": "https://raw.githubusercontent.com/menthol-inc/styler-demo/main/live-preview/styler-demo.php"
 			}
 		},
 		{
@@ -40,7 +40,7 @@
 			"path": "/tmp/setup.php",
 			"data": {
 				"resource": "url",
-				"url": "https://raw.githubusercontent.com/YOUR-NAME/YOUR-REPO/main/live-preview/setup.php"
+				"url": "https://raw.githubusercontent.com/menthol-inc/styler-demo/main/live-preview/setup.php"
 			}
 		},
 		{
